@@ -1,0 +1,29 @@
+:root { --fond: #f4f6fb; --carte: #ffffff; --texte: #1f2937; --bord: #d1d5db;
+        --principal: #2563eb; --vert: #16a34a; --rouge: #dc2626; }
+@media (prefers-color-scheme: dark) {
+  :root { --fond: #111827; --carte: #1f2937; --texte: #f3f4f6; --bord: #374151; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: var(--fond); color: var(--texte); }
+header { background: var(--principal); color: #fff; text-align: center; padding: 24px 16px; }
+header h1 { margin: 0 0 8px; }
+main { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+fieldset { background: var(--carte); border: 1px solid var(--bord); border-radius: 10px;
+           margin-bottom: 18px; padding: 16px; display: grid;
+           grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+legend { font-weight: bold; padding: 0 6px; }
+label { display: flex; flex-direction: column; font-size: 14px; gap: 5px; }
+input, select { padding: 8px; border: 1px solid var(--bord); border-radius: 6px; font-size: 15px;
+                background: var(--carte); color: var(--texte); }
+button { cursor: pointer; border: none; border-radius: 8px; padding: 10px 16px; font-size: 15px; }
+.exemples { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+.exemples button { background: var(--carte); color: var(--texte); border: 1px solid var(--bord); }
+#btn-predire { width: 100%; background: var(--principal); color: #fff; font-size: 18px; padding: 14px; }
+#btn-predire:disabled { opacity: 0.6; cursor: wait; }
+#resultat { margin-top: 20px; padding: 20px; border-radius: 10px; text-align: center; font-size: 18px; }
+.cache { display: none; }
+.accorde { background: #dcfce7; color: #14532d; border: 2px solid var(--vert); }
+.refuse { background: #fee2e2; color: #7f1d1d; border: 2px solid var(--rouge); }
+.erreur { background: #fef3c7; color: #78350f; border: 2px solid #d97706; text-align: left; }
+.jauge { height: 14px; background: #e5e7eb; border-radius: 7px; overflow: hidden; margin: 12px 0; }
+.jauge div { height: 100%; }
